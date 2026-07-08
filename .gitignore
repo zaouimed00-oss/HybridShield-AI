@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Runtime artifacts
+reports/*
+!reports/.gitkeep
+!reports/screenshots/.gitkeep
+cache/*
+!cache/.gitkeep
+logs/*
+!logs/.gitkeep
+*.db
+
+# OS
+.DS_Store
+Thumbs.db

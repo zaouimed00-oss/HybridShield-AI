@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "HybridShield AI: Multi-Layer Phishing URL Detection Platform"
+abstract: >-
+  Hybrid machine learning and multi-criteria risk-scoring framework for the
+  explainable detection of phishing URLs. Combines a lexical Random Forest
+  classifier with seven analysis modules (DNS, WHOIS/RDAP, SSL/TLS, HTML,
+  automated browser, OCR, and VirusTotal reputation) fused by an additive
+  evidence-scoring engine into an interpretable Risk Score (0-100).
+type: software
+authors:
+
+  - family-names: "Zaoui"
+    given-names: "Mohamed"
+    affiliation: "Laboratory LIMATI, FPBM, Sultan Moulay Slimane University, Beni Mellal, Morocco"
+  - family-names: "Hafidi"
+    given-names: "Mustapha"
+    affiliation: "Higher School of Technology of Guelmim (EST), Ibn Zohr University, Morocco"
+  - family-names: "Sadqi"
+    given-names: "Yassine"
+    affiliation: "Laboratory of Computer and Systems Engineering (L2IS), Faculty of Sciences and Techniques, Cadi Ayyad University, Marrakesh, Morocco"
+license: MIT
+version: "1.0.0"
+date-released: "2026-07-07"
+keywords:
+  - phishing-detection
+  - malicious-url-detection
+  - machine-learning
+  - random-forest
+  - cybersecurity
+  - explainable-ai
+repository-code: "https://github.com/zaouimed00-oss/HybridShield-AI"
+preferred-citation:
+  type: article
+  title: >-
+    HybridShield AI: A Hybrid Machine Learning and Multi-Criteria Risk-Scoring
+    Framework for Explainable Detection of Phishing URLs
+  authors:
+    - family-names: "Hafidi"
+      given-names: "Mustapha"
+    - family-names: "Zaoui"
+      given-names: "Mohamed"
+	  - family-names: "Sadqi"
+      given-names: "Yassine"
+  year: 2026
+  notes: "Under submission."

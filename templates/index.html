@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Hybrid Phishing Detector</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            max-width:900px;
+            margin:auto;
+            padding:30px;
+        }
+
+        input{
+            width:80%;
+            padding:10px;
+        }
+
+        button{
+            padding:10px 20px;
+        }
+
+        .safe{
+            color:green;
+        }
+
+        .suspicious{
+            color:orange;
+        }
+
+        .malicious{
+            color:red;
+        }
+
+        pre{
+            background:#f4f4f4;
+            padding:15px;
+            overflow:auto;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<h1>Hybrid Phishing Detection System</h1>
+
+<form method="POST">
+
+    <input
+        type="text"
+        name="url"
+        placeholder="Enter URL"
+        required
+    >
+
+    <button type="submit">
+        Scan
+    </button>
+
+</form>
+
+{% if result %}
+
+<hr>
+
+<h2>Result</h2>
+
+{% if result.decision == "SAFE" %}
+<h3 class="safe">
+SAFE
+</h3>
+
+{% elif result.decision == "SUSPICIOUS" %}
+<h3 class="suspicious">
+SUSPICIOUS
+</h3>
+
+{% else %}
+<h3 class="malicious">
+MALICIOUS
+</h3>
+
+{% endif %}
+
+<p>
+<b>Confidence:</b>
+{{ result.confidence }}%
+</p>
+
+<p>
+<b>Risk Score:</b>
+{{ result.risk_score }}
+</p>
+
+<p>
+<b>Lexical Score:</b>
+{{ result.lexical_score }}
+</p>
+
+<h3>Reasons</h3>
+
+<ul>
+
+{% for reason in result.reasons %}
+
+<li>{{ reason }}</li>
+
+{% endfor %}
+
+</ul>
+
+<h3>Full Report</h3>
+
+<pre>
+{{ result }}
+</pre>
+
+{% endif %}
+
+</body>
+</html>

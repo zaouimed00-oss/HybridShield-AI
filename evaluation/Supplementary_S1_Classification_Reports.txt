@@ -1,0 +1,140 @@
+Model: GaussianNB
+Accuracy: 0.7841143742778522
+Classification Report:
+              precision    recall  f1-score   support
+
+  legitimate       0.80      0.95      0.87    159498
+   malicious       0.69      0.30      0.42     56005
+
+    accuracy                           0.78    215503
+   macro avg       0.74      0.63      0.64    215503
+weighted avg       0.77      0.78      0.75    215503
+
+Test Accuracy :  0.784
+--------------------------------------------------------------------
+Model: DecisionTree
+Accuracy: 0.9445900985137098
+Classification Report:
+              precision    recall  f1-score   support
+
+  legitimate       0.95      0.97      0.96    159498
+   malicious       0.92      0.86      0.89     56005
+
+    accuracy                           0.94    215503
+   macro avg       0.94      0.92      0.93    215503
+weighted avg       0.94      0.94      0.94    215503
+
+Test Accuracy :  0.945
+--------------------------------------------------------------------
+Model: LogisticRegression
+Accuracy: 0.9127297531820903
+Classification Report:
+              precision    recall  f1-score   support
+
+  legitimate       0.91      0.98      0.94    159498
+   malicious       0.91      0.73      0.81     56005
+
+    accuracy                           0.91    215503
+   macro avg       0.91      0.85      0.88    215503
+weighted avg       0.91      0.91      0.91    215503
+
+Test Accuracy :  0.913
+--------------------------------------------------------------------
+Model: LinearSVC
+Accuracy: 0.9129524879004005
+Classification Report:
+              precision    recall  f1-score   support
+
+  legitimate       0.91      0.98      0.94    159498
+   malicious       0.92      0.73      0.81     56005
+
+    accuracy                           0.91    215503
+   macro avg       0.91      0.85      0.88    215503
+weighted avg       0.91      0.91      0.91    215503
+
+Test Accuracy :  0.913
+--------------------------------------------------------------------
+Model: GradientBoosting (histogram-based)
+Accuracy: 0.9361818628975003
+Classification Report:
+              precision    recall  f1-score   support
+
+  legitimate       0.94      0.97      0.96    159498
+   malicious       0.92      0.83      0.87     56005
+
+    accuracy                           0.94    215503
+   macro avg       0.93      0.90      0.91    215503
+weighted avg       0.94      0.94      0.94    215503
+
+Test Accuracy :  0.936
+--------------------------------------------------------------------
+Model: AdaBoost
+Accuracy: 0.8195663169422236
+Classification Report:
+              precision    recall  f1-score   support
+
+  legitimate       0.88      0.87      0.88    159498
+   malicious       0.65      0.67      0.66     56005
+
+    accuracy                           0.82    215503
+   macro avg       0.77      0.77      0.77    215503
+weighted avg       0.82      0.82      0.82    215503
+
+Test Accuracy :  0.820
+--------------------------------------------------------------------
+Model: Bagging
+Accuracy: 0.9516572855134268
+Classification Report:
+              precision    recall  f1-score   support
+
+  legitimate       0.95      0.98      0.97    159498
+   malicious       0.94      0.87      0.90     56005
+
+    accuracy                           0.95    215503
+   macro avg       0.95      0.92      0.94    215503
+weighted avg       0.95      0.95      0.95    215503
+
+Test Accuracy :  0.952
+--------------------------------------------------------------------
+Model: RandomForest
+Accuracy: 0.9532674719145441
+Classification Report:
+              precision    recall  f1-score   support
+
+  legitimate       0.96      0.98      0.97    159498
+   malicious       0.94      0.88      0.91     56005
+
+    accuracy                           0.95    215503
+   macro avg       0.95      0.93      0.94    215503
+weighted avg       0.95      0.95      0.95    215503
+
+Test Accuracy :  0.953
+--------------------------------------------------------------------
+Model: ExtraTrees
+Accuracy: 0.9524739794805641
+Classification Report:
+              precision    recall  f1-score   support
+
+  legitimate       0.96      0.98      0.97    159498
+   malicious       0.94      0.87      0.91     56005
+
+    accuracy                           0.95    215503
+   macro avg       0.95      0.93      0.94    215503
+weighted avg       0.95      0.95      0.95    215503
+
+Test Accuracy :  0.952
+--------------------------------------------------------------------
+Model: KNeighbors
+Accuracy: 0.9502976756704083
+Classification Report:
+              precision    recall  f1-score   support
+
+  legitimate       0.95      0.98      0.97    159498
+   malicious       0.94      0.86      0.90     56005
+
+    accuracy                           0.95    215503
+   macro avg       0.95      0.92      0.93    215503
+weighted avg       0.95      0.95      0.95    215503
+
+Test Accuracy :  0.950
+--------------------------------------------------------------------
