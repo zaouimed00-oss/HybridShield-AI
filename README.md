@@ -34,7 +34,7 @@ Full verbatim classification reports: [`evaluation/Supplementary_S1_Classificati
 ## Dataset
 
 `data/dataset_repaired.csv` — 1,077,511 labelled URLs (797,486 legitimate, 280,025 malicious),
-obtained from the public [Kaggle collection](https://www.kaggle.com/datasets/harisudhan411/phishing-and-legitimate-urls).
+obtained from the public [Kaggle collection](https://www.kaggle.com/datasets/sid321axn/malicious-urls-dataset).
 Malicious URLs originate from the [PhishTank](https://www.phishtank.com/),
 [URLhaus](https://urlhaus.abuse.ch/) and [OpenPhish](https://openphish.com/) feeds;
 legitimate URLs come from the Alexa and [Tranco](https://tranco-list.eu/) top-site rankings.
